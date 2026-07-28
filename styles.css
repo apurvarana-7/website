@@ -63,7 +63,7 @@ img { display: block; max-width: 100%; }
 .hero__inner { position: relative; max-width: var(--maxw); width: 100%; margin: 0 auto; padding: 90px clamp(20px,5vw,40px) 0; }
 .hero__title { font-family: var(--disp); font-weight: 800; font-size: clamp(58px,13vw,148px); line-height: .9; letter-spacing: -.04em; }
 .hero__name { font-family: var(--disp); font-weight: 600; font-size: clamp(18px,3vw,26px); letter-spacing: .12em; text-transform: uppercase; margin-top: 18px; }
-.hero__tag { font-size: clamp(16px,2.2vw,20px); color: rgba(255,255,255,.8); margin-top: 14px; max-width: 540px; }
+.hero__tag { font-size: clamp(16px,2.2vw,20px); color: rgba(255,255,255,.8); margin-top: 14px; max-width: 540px; text-align: left; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 .hero__cue { position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%); width: 26px; height: 42px; border: 2px solid rgba(255,255,255,.6); border-radius: 14px; }
 .hero__cue span { position: absolute; top: 8px; left: 50%; width: 4px; height: 8px; background: #fff; border-radius: 4px; transform: translateX(-50%); animation: cue 1.6s var(--ease) infinite; }
