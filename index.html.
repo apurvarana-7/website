@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Apurva Rana, Marketing portfolio. Graphic design, social media campaigns, content creation, brand collaborations and analytics." />
+  <title>Apurva Rana Marketing Portfolio</title>
+  <meta name="theme-color" content="#121214" />
+  <meta property="og:title" content="Apurva Rana Marketing Portfolio" />
+  <meta property="og:description" content="Creativity meets analytics. Social media, content, brand collaborations and measurable growth." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23121214'/%3E%3Ctext x='50' y='70' font-family='Poppins,Arial' font-size='58' font-weight='800' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand" data-bind="name">Apurva Rana</a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Work</a>
+      <a href="#reels">Reels</a>
+      <a href="#brand">Collabs</a>
+      <a href="#analytics">Analytics</a>
+      <a href="#contact" class="nav__cta">Contact</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__media" aria-hidden="true"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <h1 class="hero__title reveal">Marketing<br />Portfolio</h1>
+      <p class="hero__name reveal" style="--d:.12s" data-bind="name">Apurva Rana</p>
+      <p class="hero__tag reveal" style="--d:.2s" data-bind="tagline">Creativity meets analytics.</p>
+      <div class="hero__cta reveal" style="--d:.3s">
+        <a href="#work" class="btn btn--light">View My Work</a>
+        <a href="#contact" class="btn btn--outline">Contact Me</a>
+      </div>
+    </div>
+    <a href="#about" class="hero__cue" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- ============ ABOUT ME ============ -->
+  <section class="section about" id="about">
+    <div class="wrap about__grid">
+      <div class="about__text reveal">
+        <h2 class="display">About Me</h2>
+        <p>Hi, I'm <strong data-bind="name">Apurva Rana</strong>, a digital marketing professional and content creator passionate about creating meaningful brand experiences through social media, visual storytelling, and creative strategy.</p>
+        <p>Through experience across social media marketing, content creation, influencer collaborations, SEO, email marketing, and digital campaigns, I enjoy combining creativity with data to create content that not only looks engaging but also supports brand growth. I have worked on developing social media strategies, creating branded graphics, producing short form videos, managing content calendars, and collaborating with brands to create authentic digital experiences.</p>
+        <p>My approach to marketing focuses on understanding audiences, creating content that tells a story, and using insights to continuously improve performance. From designing social media visuals and editing reels to analyzing engagement trends and identifying opportunities for growth, I enjoy every step of the creative process.</p>
+        <p>I have experience creating content across platforms including Instagram, TikTok, LinkedIn, Pinterest, and Facebook, while using tools such as Canva, Adobe Creative Suite, CapCut, Meta Insights, GA4, and marketing analytics platforms to bring ideas to life and measure impact.</p>
+        <p>This portfolio showcases my creative journey through social media designs, reels, brand collaborations, and personal content creation. Each project reflects my passion for storytelling, branding, and building digital connections that help brands stand out in today's evolving online landscape.</p>
+      </div>
+      <div class="about__photo reveal" style="--d:.1s">
+        <img src="assets/img/portrait.jpg" alt="Apurva Rana" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MY EDUCATION ============ -->
+  <section class="section edu" id="education">
+    <div class="wrap">
+      <h2 class="display reveal">My Education</h2>
+      <div class="edu__card reveal" style="--d:.1s">
+        <div class="edu__item">
+          <h3>Master of Business Administration (MBA) - Marketing and Digital Marketing</h3>
+          <p class="edu__meta">University of New Haven &middot; West Haven, Connecticut</p>
+          <p class="edu__meta">Graduated May 2026 &middot; GPA 3.96 / 4.0</p>
+        </div>
+        <div class="edu__item">
+          <h3>Bachelor of Business Administration (BBA) - Digital Marketing</h3>
+          <p class="edu__meta">Chandigarh University &middot; Punjab, India</p>
+          <p class="edu__meta">Graduated May 2024 &middot; GPA 3.7 / 4.0</p>
+        </div>
+        <div class="edu__course">
+          <span class="edu__label">Relevant coursework</span>
+          <ul>
+            <li>Digital Marketing Strategy</li><li>Consumer Behavior</li><li>Marketing Analytics</li>
+            <li>Social Media Marketing</li><li>Search Engine Marketing (SEM)</li>
+            <li>Search Engine Optimization (SEO)</li><li>Brand Management</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ SKILLS & TOOLS ============ -->
+  <section class="section skills" id="skills">
+    <div class="wrap">
+      <h2 class="display reveal">Tools &amp; Skills</h2>
+
+      <div class="skills__group reveal" style="--d:.05s">
+        <div class="skills__label">Creative &amp; Design Tools</div>
+        <div class="skills__grid">
+          <div class="skill__card"><img src="assets/img/skills/canva.svg" alt="Canva" /><span>Canva</span></div>
+          <div class="skill__card"><img src="assets/img/skills/photoshop.svg" alt="Photoshop" /><span>Photoshop</span></div>
+          <div class="skill__card"><img src="assets/img/skills/illustrator.svg" alt="Illustrator" /><span>Illustrator</span></div>
+          <div class="skill__card"><img src="assets/img/skills/premiere.svg" alt="Premiere Pro" /><span>Premiere Pro</span></div>
+          <div class="skill__card"><img src="assets/img/skills/aftereffects.svg" alt="After Effects" /><span>After Effects</span></div>
+          <div class="skill__card"><img src="assets/img/skills/indesign.svg" alt="InDesign" /><span>InDesign</span></div>
+          <div class="skill__card"><img src="assets/img/skills/lightroom.svg" alt="Lightroom" /><span>Lightroom</span></div>
+        </div>
+      </div>
+
+      <div class="skills__group reveal" style="--d:.10s">
+        <div class="skills__label">Video Editing</div>
+        <div class="skills__grid">
+          <div class="skill__card"><img src="assets/img/skills/premiere.svg" alt="Premiere Pro" /><span>Premiere Pro</span></div>
+          <div class="skill__card"><img src="assets/img/skills/aftereffects.svg" alt="After Effects" /><span>After Effects</span></div>
+          <div class="skill__card"><img src="assets/img/skills/capcut.svg" alt="CapCut" /><span>CapCut</span></div>
+          <div class="skill__card"><img src="assets/img/skills/vn.svg" alt="VN" /><span>VN</span></div>
+          <div class="skill__card"><img src="assets/img/skills/inshot.svg" alt="InShot" /><span>InShot</span></div>
+        </div>
+      </div>
+
+      <div class="skills__group reveal" style="--d:.15s">
+        <div class="skills__label">Social Media Platforms</div>
+        <div class="skills__grid">
+          <div class="skill__card"><img src="assets/img/skills/instagram.svg" alt="Instagram" /><span>Instagram</span></div>
+          <div class="skill__card"><img src="assets/img/skills/tiktok.svg" alt="TikTok" /><span>TikTok</span></div>
+          <div class="skill__card"><img src="assets/img/skills/linkedin.svg" alt="LinkedIn" /><span>LinkedIn</span></div>
+          <div class="skill__card"><img src="assets/img/skills/pinterest.svg" alt="Pinterest" /><span>Pinterest</span></div>
+          <div class="skill__card"><img src="assets/img/skills/facebook.svg" alt="Facebook" /><span>Facebook</span></div>
+          <div class="skill__card"><img src="assets/img/skills/youtube.svg" alt="YouTube" /><span>YouTube</span></div>
+          <div class="skill__card"><img src="assets/img/skills/twitter.svg" alt="X (Twitter)" /><span>X (Twitter)</span></div>
+          <div class="skill__card"><img src="assets/img/skills/snapchat.svg" alt="Snapchat" /><span>Snapchat</span></div>
+        </div>
+      </div>
+
+      <div class="skills__group reveal" style="--d:.20s">
+        <div class="skills__label">Marketing &amp; Analytics Tools</div>
+        <div class="skills__grid">
+          <div class="skill__card"><img src="assets/img/skills/ga4.svg" alt="GA4" /><span>GA4</span></div>
+          <div class="skill__card"><img src="assets/img/skills/googleads.svg" alt="Google Ads" /><span>Google Ads</span></div>
+          <div class="skill__card"><img src="assets/img/skills/meta.svg" alt="Meta Ads" /><span>Meta Ads</span></div>
+          <div class="skill__card"><img src="assets/img/skills/mailchimp.svg" alt="Mailchimp" /><span>Mailchimp</span></div>
+          <div class="skill__card"><img src="assets/img/skills/hubspot.svg" alt="HubSpot" /><span>HubSpot</span></div>
+          <div class="skill__card"><img src="assets/img/skills/salesforce.svg" alt="Salesforce" /><span>Salesforce</span></div>
+          <div class="skill__card"><img src="assets/img/skills/semrush.svg" alt="Semrush" /><span>Semrush</span></div>
+        </div>
+      </div>
+
+      <div class="skills__group reveal" style="--d:.25s">
+        <div class="skills__label">Scheduling &amp; Management</div>
+        <div class="skills__grid">
+          <div class="skill__card"><img src="assets/img/skills/sproutsocial.svg" alt="Sprout Social" /><span>Sprout Social</span></div>
+          <div class="skill__card"><img src="assets/img/skills/buffer.svg" alt="Buffer" /><span>Buffer</span></div>
+          <div class="skill__card"><img src="assets/img/skills/metricool.svg" alt="Metricool" /><span>Metricool</span></div>
+          <div class="skill__card"><img src="assets/img/skills/microsoft.svg" alt="Microsoft Office" /><span>Microsoft 365</span></div>
+          <div class="skill__card"><img src="assets/img/skills/wordpress.svg" alt="WordPress" /><span>WordPress</span></div>
+          <div class="skill__card"><img src="assets/img/skills/notion.svg" alt="Notion" /><span>Notion</span></div>
+          <div class="skill__card"><img src="assets/img/skills/asana.svg" alt="Asana" /><span>Asana</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ WORK EXPERIENCE — GRAPHICS ============ -->
+  <section class="section work" id="work">
+    <div class="wrap">
+      <h2 class="display reveal">Work Experience</h2>
+      <div class="chip reveal" style="--d:.06s">Social Media Marketing: Graphics</div>
+      <div class="gallery gallery--2">
+        <figure class="ga reveal" data-lb="image" data-src="assets/img/graphics1.png"><img src="assets/img/graphics1.png" alt="Social media graphic" loading="lazy" /></figure>
+        <figure class="ga reveal" style="--d:.05s" data-lb="image" data-src="assets/img/graphics2.png"><img src="assets/img/graphics2.png" alt="Social media graphic" loading="lazy" /></figure>
+        <figure class="ga reveal" style="--d:.10s" data-lb="image" data-src="assets/img/graphics3.png"><img src="assets/img/graphics3.png" alt="Social media graphic" loading="lazy" /></figure>
+        <figure class="ga reveal" style="--d:.15s" data-lb="image" data-src="assets/img/graphics4.png"><img src="assets/img/graphics4.png" alt="Social media graphic" loading="lazy" /></figure>
+        <figure class="ga reveal" style="--d:.20s" data-lb="image" data-src="assets/img/graphics5.png"><img src="assets/img/graphics5.png" alt="Social media graphic" loading="lazy" /></figure>
+        <figure class="ga reveal" style="--d:.25s" data-lb="image" data-src="assets/img/graphics6.jpg"><img src="assets/img/graphics6.jpg" alt="Social media graphic" loading="lazy" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REELS AND VIDEOS ============ -->
+  <section class="section reels" id="reels">
+    <div class="wrap">
+      <div class="chip chip--center reveal">Reels and Videos</div>
+      <div class="reelgrid reelgrid--3">
+        <figure class="reel reveal" data-lb="video" data-src="assets/video/fundraiser.mp4"><video class="reelvid" src="assets/video/fundraiser.mp4" poster="assets/video/fundraiser_thumb.jpg" loop muted playsinline preload="metadata"></video></figure>
+        <figure class="reel reveal" style="--d:0.08s" data-lb="video" data-src="assets/video/winterbreak.mp4"><video class="reelvid" src="assets/video/winterbreak.mp4" poster="assets/video/winterbreak_thumb.jpg" loop muted playsinline preload="metadata"></video></figure>
+        <figure class="reel reveal" style="--d:0.16s" data-lb="video" data-src="assets/video/playground.mp4"><video class="reelvid" src="assets/video/playground.mp4" poster="assets/video/playground_thumb.jpg" loop muted playsinline preload="metadata"></video></figure>
+        <figure class="reel reveal" data-lb="video" data-src="assets/video/reel1.mp4"><video class="reelvid" src="assets/video/reel1.mp4" poster="assets/video/reel1_thumb.jpg" loop muted playsinline preload="metadata"></video></figure>
+        <figure class="reel reveal" style="--d:0.08s" data-lb="video" data-src="assets/video/reel2.mp4"><video class="reelvid" src="assets/video/reel2.mp4" poster="assets/video/reel2_thumb.jpg" loop muted playsinline preload="metadata"></video></figure>
+        <figure class="reel reveal" style="--d:0.16s" data-lb="video" data-src="assets/video/reel3.mp4"><video class="reelvid" src="assets/video/reel3.mp4" poster="assets/video/reel3_thumb.jpg" loop muted playsinline preload="metadata"></video></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BRAND COLLABORATIONS ============ -->
+  <section class="section brand" id="brand">
+    <div class="wrap">
+      <div class="chip chip--center reveal">Brand Collaborations</div>
+      <div class="reelgrid reelgrid--3">
+        <figure class="reel reveal" data-lb="video" data-src="assets/video/brand1.mp4"><video class="reelvid" src="assets/video/brand1.mp4" poster="assets/video/brand1_thumb.jpg" loop muted playsinline preload="metadata"></video></figure>
+        <figure class="reel reveal" style="--d:.06s" data-lb="video" data-src="assets/video/brand2.mp4"><video class="reelvid" src="assets/video/brand2.mp4" poster="assets/video/brand2_thumb.jpg" loop muted playsinline preload="metadata"></video></figure>
+        <figure class="reel reveal" style="--d:.12s" data-lb="video" data-src="assets/video/brand3.mp4"><video class="reelvid" src="assets/video/brand3.mp4" poster="assets/video/brand3_thumb.jpg" loop muted playsinline preload="metadata"></video></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTENT CREATOR & PERSONAL BRAND ============ -->
+  <section class="section pbrand" id="personal">
+    <div class="wrap pbrand__grid">
+      <div class="pbrand__full reveal">
+        <h2 class="display reveal">Content Creator</h2>
+        <div class="pbrand__horiz">
+          <p>Beyond my professional work, I'm a digital content creator with <strong>9,000+ organic followers</strong> on Instagram, built through consistent storytelling, strategic content planning, and genuine audience engagement, never through paid growth or shortcuts.</p>
+          <p>My content lives at the intersection of <strong>Fashion, Beauty, and Lifestyle</strong>. I plan every post intentionally, from visual aesthetic and caption tone to hashtag strategy and posting cadence, tracking performance through analytics to keep refining what works.</p>
+          <p>I've completed <strong>paid brand collaborations</strong> with recognizable names including Little Trees, the iconic car scent brand, a NYC restaurant, and several other lifestyle and fashion brands, each treated as a full mini campaign with clear direction and measurable engagement.</p>
+          <p>Running my own page has given me firsthand experience in audience growth, content strategy, community engagement, and personal branding, teaching me to think like both a creator and a marketer in every campaign I work on.</p>
+        </div>
+        <a class="pbrand__link" data-bind-href="instagram" data-bind="instagramHandle" target="_blank" rel="noopener" href="#">@__apurvarana__</a>
+        <div class="pbrand__shot reveal" style="--d:.1s">
+          <img src="assets/img/igprofile.jpg" alt="Instagram profile @__apurvarana__" loading="lazy" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ SOCIAL MEDIA GROWTH & ANALYTICS ============ -->
+  <section class="section analytics" id="analytics">
+    <div class="wrap">
+      <div class="chip chip--center reveal">Social Media Growth &amp; Analytics</div>
+      <div class="dash reveal" style="--d:.06s">
+        <!-- Overview card -->
+        <div class="dash__card">
+          <div class="dash__icons">
+            <div><span class="ic">♡</span><b>12K</b></div>
+            <div><span class="ic">💬</span><b>28</b></div>
+            <div><span class="ic">↻</span><b>85</b></div>
+            <div><span class="ic">➤</span><b>344</b></div>
+            <div><span class="ic">⛉</span><b>486</b></div>
+          </div>
+          <div class="dash__tabs"><span class="on">Overview</span><span>Engagement</span><span>Audience</span></div>
+          <p class="dash__sum">Summary</p>
+          <div class="dash__stats">
+            <div class="ds"><small>Views</small><b data-count="187973">0</b></div>
+            <div class="ds"><small>Accounts reached</small><b data-count="138842">0</b></div>
+            <div class="ds"><small>Average watch time</small><b>5s</b></div>
+            <div class="ds"><small>Follows</small><b data-count="180">0</b></div>
+          </div>
+        </div>
+        <!-- Views donut card -->
+        <div class="dash__card dash__card--donut">
+          <p class="dash__cardtitle">Views</p>
+          <div class="donut" id="donut">
+            <div class="donut__hole">
+              <small>Views</small>
+              <b data-count="356503">0</b>
+            </div>
+          </div>
+          <ul class="donut__legend">
+            <li><span class="dot dot--pink"></span>Followers<em>3.6%</em></li>
+            <li><span class="dot dot--purple"></span>Non-followers<em>96.4%</em></li>
+          </ul>
+        </div>
+      </div>
+      <div class="gallery gallery--2" style="margin-top:40px;">
+        <figure class="ga reveal" data-lb="image" data-src="assets/img/analytics1.jpg"><img src="assets/img/analytics1.jpg" alt="Instagram analytics - views and reach" loading="lazy" /></figure>
+        <figure class="ga reveal" style="--d:.05s" data-lb="image" data-src="assets/img/analytics2.jpg"><img src="assets/img/analytics2.jpg" alt="Instagram analytics - top sources of views" loading="lazy" /></figure>
+        <figure class="ga reveal" style="--d:.10s" data-lb="image" data-src="assets/img/analytics3.jpg"><img src="assets/img/analytics3.jpg" alt="Instagram analytics - likes saves shares" loading="lazy" /></figure>
+        <figure class="ga reveal" style="--d:.15s" data-lb="image" data-src="assets/img/analytics4.jpg"><img src="assets/img/analytics4.jpg" alt="Instagram analytics - views by content type" loading="lazy" /></figure>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="wrap contact__grid">
+      <div class="contact__left reveal">
+        <h2 class="display">Let's work<br />together.</h2>
+        <ul class="contact__links">
+          <li><span>Email</span><a data-bind-href="email" data-bind="email" href="#">apurva@example.com</a></li>
+          <li><span>LinkedIn</span><a data-bind-href="linkedin" target="_blank" rel="noopener" href="#">View profile</a></li>
+          <li><span>Instagram</span><a data-bind-href="instagram" data-bind="instagramHandle" target="_blank" rel="noopener" href="#">@__apurvarana__</a></li>
+        </ul>
+      </div>
+      <form class="contact__form reveal" style="--d:.1s" id="contactForm">
+        <label>Name<input type="text" name="name" required /></label>
+        <label>Email<input type="email" name="email" required /></label>
+        <label>Message<textarea name="message" rows="4" required></textarea></label>
+        <button type="submit" class="btn btn--dark">Send message</button>
+        <p class="contact__note">Opens your email app with the message ready to send.</p>
+      </form>
+    </div>
+  </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__row">
+      <span>&copy; <span id="year"></span> <span data-bind="name">Apurva Rana</span> &middot; Marketing Portfolio</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lb" id="lb" aria-hidden="true">
+    <button class="lb__close" id="lbClose" aria-label="Close">&times;</button>
+    <div class="lb__stage" id="lbStage"></div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
